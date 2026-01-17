@@ -1,2 +1,2 @@
 # android-url-scanner
-An Android application built with Kotlin that scans URLs using the VirusTotal API to predict cybersecurity risk, providing both background protection and a manual URL check interface
+An Android URL security scanner built with Kotlin, this app leverages the VirusTotal API to evaluate links for potential malware, phishing, and other cybersecurity risks. It can run in the background to automatically analyze URLs before they are opened, providing users with real-time risk scores and safer browsing. In addition to background scanning, the app includes a manual search bar that allows users to paste and scan any URL on demand, making it useful for both everyday browsing safety and cybersecurity awareness
